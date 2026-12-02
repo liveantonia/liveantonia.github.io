@@ -577,6 +577,39 @@ footer .footer-name {
   text-align: center;
 }
 
+.pub-item.has-thumb {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.pub-thumb {
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border, rgba(127,127,127,0.25));
+  background: #fff;           /* matplotlib plots have white bg; keeps them clean in dark mode */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.pub-thumb:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+.pub-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;        /* uniform tiles even if plots differ in shape */
+  object-fit: contain;        /* use "cover" if you prefer cropping to fill */
+}
+
+/* Stack on phones */
+@media (max-width: 640px) {
+  .pub-item.has-thumb { grid-template-columns: 1fr; }
+  .pub-thumb { max-width: 320px; }
+}
+
 /* ---------- Community Page ---------- */
 .community-header {
   background: var(--bg-secondary);
