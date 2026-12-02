@@ -577,6 +577,55 @@ footer .footer-name {
   text-align: center;
 }
 
+/* ---------- Community Page ---------- */
+.community-header {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 3rem 2rem 2rem;
+  text-align: center;
+}
+
+.community-header .section-label {
+  margin-bottom: 0.5rem;
+}
+
+.community-container {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.community-section + .community-section {
+  margin-top: 3rem;
+}
+
+.community-section h2 {
+  margin-bottom: 1rem;
+}
+
+.community-talk {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.community-talk:last-child {
+  border-bottom: none;
+}
+
+.community-talk h3 {
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 1.1rem;
+}
+
+.community-date {
+  color: var(--hot-pink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
 .pub-container {
   max-width: 860px;
   margin: 0 auto;

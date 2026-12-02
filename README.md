@@ -11,6 +11,7 @@ Personal website for Antonia von Stauffenberg — astrophysicist.
 - **About section** with portrait photo and research summary
 - **CV page** with PDF upload / drag-and-drop viewer
 - **Publications page** with filterable list (journal / preprint / proceedings)
+- **Community page** with outreach talks and a Women's+ section
 
 ## Pages
 
@@ -19,6 +20,7 @@ Personal website for Antonia von Stauffenberg — astrophysicist.
 | `index.html` | `/` | Main landing page |
 | `cv.html` | `/cv.html` | CV — upload or auto-load a PDF |
 | `publications.html` | `/publications.html` | Publications list |
+| `community.html` | `/community.html` | Outreach and community initiatives |
 
 ## Customisation
 
