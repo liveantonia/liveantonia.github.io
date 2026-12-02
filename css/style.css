@@ -756,6 +756,21 @@ footer .footer-name {
   opacity: 1;
 }
 
+/* Centre the label in the header (same fix the CV header uses) */
+.community-header p {
+  margin: 0 auto;
+}
+
+/* Centre everything in the body of the page */
+.community-container {
+  max-width: 760px;
+  text-align: center;
+}
+
+.community-container p {
+  margin: 0 auto 1rem;   /* centres the 70ch-wide paragraph box */
+}
+
 /* ---------- Page wrapper (non-index pages) ---------- */
 .page-wrapper {
   padding-top: 64px;
