@@ -579,7 +579,7 @@ footer .footer-name {
 
 .pub-item.has-thumb {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 1fr 200px;   /* text on the left, plot on the right */
   gap: 1.25rem;
   align-items: start;
 }
@@ -591,6 +591,9 @@ footer .footer-name {
   border: 1px solid var(--border, rgba(127,127,127,0.25));
   background: #fff;           /* matplotlib plots have white bg; keeps them clean in dark mode */
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.pub-item.has-thumb .pub-thumb {
+  order: 2;                   /* moves the plot into the right-hand column */
 }
 .pub-thumb:hover {
   transform: translateY(-2px);
@@ -604,7 +607,7 @@ footer .footer-name {
   object-fit: contain;        /* use "cover" if you prefer cropping to fill */
 }
 
-/* Stack on phones */
+/* Phones: stack text above the plot */
 @media (max-width: 640px) {
   .pub-item.has-thumb { grid-template-columns: 1fr; }
   .pub-thumb { max-width: 320px; }
